@@ -1,0 +1,161 @@
+lang,text,label,group
+en,"I really loved this movie, the story kept me hooked until the end",pos,0
+en,The food was delicious and the staff were super friendly,pos,1
+en,"Great phone, the battery lasts me two full days",pos,2
+en,This course taught me so much and the instructor was clear,pos,3
+en,"What a beautiful day, I feel so happy",pos,4
+en,"The app is fast, simple and does exactly what I need",pos,5
+en,"Best purchase I made this year, totally worth the money",pos,6
+en,The hotel room was clean and the view was amazing,pos,7
+en,I am proud of how the team handled the project,pos,8
+en,"Excellent service, they fixed my problem in minutes",pos,9
+en,"The concert was incredible, I would go again tomorrow",pos,10
+en,My new laptop is quick and the screen looks great,pos,11
+en,"Such a lovely café, the coffee is perfect",pos,12
+en,The book was inspiring and easy to read,pos,13
+en,I enjoyed every minute of the trip,pos,14
+en,"Thank you so much, this really helped me",pos,15
+en,The delivery arrived early and everything was well packed,pos,16
+en,She is a wonderful teacher and explains things patiently,pos,17
+en,"The update made everything smoother, nice work",pos,18
+en,I am very satisfied with the quality of this jacket,pos,19
+en,"Amazing game, the graphics and the music are fantastic",pos,20
+en,The doctor was kind and answered all my questions,pos,21
+en,"This is the best pizza in town, highly recommend it",pos,22
+en,"Good news, I passed the exam with a great grade",pos,23
+en,"The new design looks clean and modern, I like it",pos,24
+en,"Not bad at all, actually better than I expected",pos,25
+en,"I can't complain, the support team was very helpful",pos,26
+en,The workshop was fun and I learned a lot,pos,27
+en,Brilliant performance by the whole cast,pos,28
+en,It works perfectly and was easy to set up,pos,29
+en,I feel confident and excited about the new job,pos,30
+en,"The park is peaceful and well kept, a nice place to relax",pos,31
+en,Their customer care is fast and polite,pos,32
+en,"What a pleasant surprise, the gift is perfect",pos,33
+en,I would happily buy from this shop again,pos,34
+en,"The soup was warm and tasty, just what I wanted",pos,35
+en,The lecture was interesting and the examples were useful,pos,36
+en,Really happy with my results this semester,pos,37
+en,The speakers sound crisp and the bass is strong,pos,38
+en,A smooth flight and a very kind crew,pos,39
+en,"I hated this movie, it was boring and far too long",neg,0
+en,The food was cold and the waiter was rude,neg,1
+en,"Terrible phone, the battery dies before lunch",neg,2
+en,This course was a waste of time and the instructor was confusing,neg,3
+en,"What a horrible day, everything went wrong",neg,4
+en,The app keeps crashing and it is painfully slow,neg,5
+en,"Worst purchase of the year, I want my money back",neg,6
+en,The hotel room was dirty and the noise kept me awake,neg,7
+en,I am disappointed with how the team handled the project,neg,8
+en,"Awful service, nobody answered my emails for a week",neg,9
+en,The concert was a mess and the sound was awful,neg,10
+en,My new laptop is slow and the screen is already broken,neg,11
+en,"Such a dull café, the coffee tastes burnt",neg,12
+en,The book was dull and I could not finish it,neg,13
+en,I regret going on this trip,neg,14
+en,"This did not help at all, I am more confused now",neg,15
+en,The delivery arrived late and the box was damaged,neg,16
+en,He is a terrible teacher and never explains anything,neg,17
+en,"The update broke everything, this is unacceptable",neg,18
+en,I am very unhappy with the quality of this jacket,neg,19
+en,"Boring game, the controls are bad and it freezes",neg,20
+en,The doctor was rude and ignored my questions,neg,21
+en,"This is the worst pizza in town, do not order it",neg,22
+en,"Bad news, I failed the exam again",neg,23
+en,The new design looks messy and hard to use,neg,24
+en,"Not good at all, much worse than I expected",neg,25
+en,I can't believe how useless the support team was,neg,26
+en,The workshop was a waste and I learned nothing,neg,27
+en,Terrible performance by the whole cast,neg,28
+en,It does not work and the setup was a nightmare,neg,29
+en,I feel anxious and tired about the new job,neg,30
+en,"The park is dirty and crowded, a horrible place to visit",neg,31
+en,Their customer care is slow and impolite,neg,32
+en,"What an unpleasant surprise, the gift arrived broken",neg,33
+en,I would never buy from this shop again,neg,34
+en,"The soup was cold and tasteless, so disappointing",neg,35
+en,The lecture was dull and the examples made no sense,neg,36
+en,Really upset with my results this semester,neg,37
+en,The speakers sound muddy and they stopped working,neg,38
+en,A delayed flight and a very rude crew,neg,39
+ar,الفيلم ده تحفة بجد وكنت مستمتع طول الوقت,pos,0
+ar,الأكل كان طعمه جامد والناس هناك محترمين أوي,pos,1
+ar,موبايل جامد البطارية بتكمل معايا يومين,pos,2
+ar,الكورس ده فادني جدا والمدرس بيشرح حلو,pos,3
+ar,النهاردة يوم حلو أوي وأنا مبسوط,pos,4
+ar,التطبيق سريع وسهل وبيعمل اللي محتاجه بالظبط,pos,5
+ar,أحسن حاجة اشتريتها السنة دي وتستاهل فلوسها,pos,6
+ar,أوضة الفندق كانت نضيفة والمنظر خرافي,pos,7
+ar,أنا فخور بالشغل اللي الفريق عمله في المشروع,pos,8
+ar,خدمة ممتازة حلوا مشكلتي في دقايق,pos,9
+ar,الحفلة كانت هايلة وأنا مستعد أروح تاني بكرة,pos,10
+ar,اللابتوب الجديد سريع والشاشة تجنن,pos,11
+ar,كافيه جميل والقهوة هناك تمام,pos,12
+ar,الكتاب ده ملهم وسهل في القراية,pos,13
+ar,استمتعت بكل لحظة في الرحلة,pos,14
+ar,شكرا ليك أوي ده ساعدني فعلا,pos,15
+ar,الطلب وصل بدري والتغليف كان ممتاز,pos,16
+ar,هي مدرسة محترمة وبتشرح بصبر,pos,17
+ar,التحديث الجديد خلى كل حاجة أسلس تسلم إيديهم,pos,18
+ar,أنا راضي جدا عن جودة الجاكيت ده,pos,19
+ar,اللعبة تحفة والجرافيكس والموسيقى خطيرة,pos,20
+ar,الدكتور كان لطيف وجاوب على كل أسئلتي,pos,21
+ar,دي أحلى بيتزا في البلد وأنصح بيها جدا,pos,22
+ar,أخبار حلوة نجحت في الامتحان بتقدير عالي,pos,23
+ar,التصميم الجديد شكله شيك ومرتب وعجبني,pos,24
+ar,مش وحش خالص وأحسن من اللي كنت متوقعه,pos,25
+ar,مفيش عليه كلام فريق الدعم كان متعاون جدا,pos,26
+ar,الورشة كانت ممتعة وأنا اتعلمت حاجات كتير,pos,27
+ar,أداء رائع من الممثلين كلهم,pos,28
+ar,شغال زي الفل وتركيبه كان سهل,pos,29
+ar,أنا متحمس وواثق بخصوص الشغل الجديد,pos,30
+ar,الحديقة هادية ونضيفة ومكان حلو للراحة,pos,31
+ar,خدمة العملاء سريعة ومؤدبة,pos,32
+ar,يا سلام مفاجأة جميلة والهدية تجنن,pos,33
+ar,هاشتري من المحل ده تاني من غير تفكير,pos,34
+ar,الشوربة كانت سخنة وطعمها حلو زي ما كنت عايز,pos,35
+ar,المحاضرة كانت شيقة والأمثلة مفيدة,pos,36
+ar,مبسوط أوي بنتيجتي الترم ده,pos,37
+ar,السماعات صوتها نقي والباص جامد,pos,38
+ar,الطيارة كانت مريحة وطاقم الطيارة محترم جدا,pos,39
+ar,الفيلم ده وحش وممل وطويل أوي,neg,0
+ar,الأكل كان ساقع والجرسون كان قليل الذوق,neg,1
+ar,موبايل زفت البطارية بتخلص قبل الغدا,neg,2
+ar,الكورس ده مضيعة وقت والمدرس مش بيعرف يشرح,neg,3
+ar,النهاردة يوم وحش وكل حاجة بوظت,neg,4
+ar,التطبيق بيقفل لوحده وبطيء بشكل يقرف,neg,5
+ar,أوحش حاجة اشتريتها السنة دي عايز فلوسي,neg,6
+ar,أوضة الفندق كانت وسخة والدوشة منعتني أنام,neg,7
+ar,أنا زعلان من طريقة الفريق في الشغل على المشروع,neg,8
+ar,خدمة زفت محدش رد على الإيميلات بتاعتي أسبوع,neg,9
+ar,الحفلة كانت فوضى والصوت كان وحش,neg,10
+ar,اللابتوب الجديد تقيل والشاشة اتكسرت بسرعة,neg,11
+ar,كافيه رخم والقهوة طعمها محروق,neg,12
+ar,الكتاب ممل ومقدرتش أكمله,neg,13
+ar,ندمت إني رحت الرحلة دي,neg,14
+ar,ده معملش حاجة وأنا اتلخبطت أكتر,neg,15
+ar,الطلب وصل متأخر والكرتونة كانت مبهدلة,neg,16
+ar,هو مدرس وحش ومبيشرحش أي حاجة,neg,17
+ar,التحديث بوظ كل حاجة ده مش معقول,neg,18
+ar,أنا مش راضي خالص عن جودة الجاكيت ده,neg,19
+ar,اللعبة مملة والتحكم وحش وبتهنج,neg,20
+ar,الدكتور كان قليل الأدب وتجاهل أسئلتي,neg,21
+ar,دي أوحش بيتزا في البلد متطلبوهاش,neg,22
+ar,أخبار وحشة سقطت في الامتحان تاني,neg,23
+ar,التصميم الجديد شكله مبوظ وصعب في الاستخدام,neg,24
+ar,مش كويس خالص وأسوأ بكتير من اللي كنت متوقعه,neg,25
+ar,مش مصدق قد إيه فريق الدعم كان فاشل,neg,26
+ar,الورشة كانت مضيعة وقت ومتعلمتش حاجة,neg,27
+ar,أداء وحش جدا من الممثلين كلهم,neg,28
+ar,مش شغال والتركيب كان كابوس,neg,29
+ar,أنا قلقان وتعبان بخصوص الشغل الجديد,neg,30
+ar,الحديقة وسخة وزحمة ومكان وحش للزيارة,neg,31
+ar,خدمة العملاء بطيئة ومش محترمة,neg,32
+ar,يا خسارة مفاجأة وحشة والهدية وصلت مكسورة,neg,33
+ar,مش هاشتري من المحل ده تاني أبدا,neg,34
+ar,الشوربة كانت ساقعة وملهاش طعم ومحبطة,neg,35
+ar,المحاضرة كانت ممله والأمثلة مش مفهومة,neg,36
+ar,زعلان أوي من نتيجتي الترم ده,neg,37
+ar,السماعات صوتها مكتوم وبطلت تشتغل,neg,38
+ar,الطيارة اتأخرت وطاقم الطيارة كان قليل الذوق,neg,39
